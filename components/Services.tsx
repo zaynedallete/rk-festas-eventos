@@ -37,7 +37,7 @@ const services = [
     id: "garcons",
     title: "Equipe de Garçons",
     description: "Atendimento que faz a diferença. Equipe treinada para cuidar de cada detalhe durante o seu evento.",
-    image: "/imagens/espaco04.jpeg",
+    image: "/imagens/Garcons.jpeg",
     items: ["Agilidade no serviço", "Organização durante o evento", "Atendimento cordial", "Postura profissional"],
     badge: null,
     icon: "🍽️",

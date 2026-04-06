@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Services from "@/components/Services";
+import Buffet from "@/components/Buffet";
 import Gallery from "@/components/Gallery";
 import ForWho from "@/components/ForWho";
 import Differentials from "@/components/Differentials";
@@ -16,6 +17,7 @@ export default function Home() {
         <Hero />
         <About />
         <Services />
+        <Buffet />
         <Gallery />
         <ForWho />
         <Differentials />
